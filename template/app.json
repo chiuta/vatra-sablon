@@ -1,6 +1,6 @@
 {
   "id": "__ID__", "name": "__NAME__", "tagline": "__TAGLINE__", "singular": "Punct", "icon": "📍", "color": "#1565c0",
-  "data": "https://chiuta.ro/vatra-date/__ID__/", "tag": "vatra-__ID__", "version": "0.2.1",
+  "data": "https://chiuta.ro/vatra-date/__ID__/", "tag": "vatra-__ID__", "version": "0.2.2",
   "fields": { "operator": "Operator", "opening_hours": "Program" },
   "reports": { "ok": "✅ În regulă", "broken": "🔒 Nu funcționează" },
   "bad": ["broken"]
