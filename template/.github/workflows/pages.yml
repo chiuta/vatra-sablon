@@ -11,11 +11,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
-        with: { repository: chiuta/vatra-core, ref: d32515d6bf9920d34d824ddca6eb6516842a8fe8, path: core }  # vatra-core 0.2.2
+        with: { repository: chiuta/vatra-core, ref: b7986892696597c5a81cdc28381e7c0b632c59a4, path: core }  # vatra-core 0.3.0
       - uses: actions/setup-node@v4
         with: { node-version: latest }
       - run: node core/build.mjs . _pages/app
-      - run: printf '<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=app/">' > _pages/index.html
+      - run: node core/landing.mjs . _pages
       - uses: actions/upload-pages-artifact@v3
         with: { path: _pages }
       - id: deploy
