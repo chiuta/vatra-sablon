@@ -1,0 +1,277 @@
+{
+  "id": "scutul",
+  "name": "SCUTUL",
+  "tagline": "unde te duci în caz de urgență",
+  "singular": "Loc de urgență",
+  "icon": "🛡️",
+  "color": "#37474f",
+  "data": "https://chiuta.ro/vatra-date/scutul/",
+  "tag": "vatra-scutul",
+  "version": "0.4.0",
+  "fields": {
+    "emergency": "Urgență",
+    "amenity": "Tip",
+    "opening_hours": "Program",
+    "phone": "Telefon",
+    "operator": "Operator"
+  },
+  "values": {
+    "yes": "da",
+    "assembly_point": "punct de adunare",
+    "hospital": "spital",
+    "fire_station": "pompieri"
+  },
+  "reports": {
+    "ok": "✅ Este acolo",
+    "blocked": "🚧 Inaccesibil",
+    "missing": "❌ Nu există"
+  },
+  "bad": [],
+  "filters": [
+    {
+      "id": "adunare",
+      "tag": "emergency",
+      "value": "assembly_point",
+      "label": "Puncte de adunare"
+    },
+    {
+      "id": "spital",
+      "tag": "amenity",
+      "value": "hospital",
+      "label": "🏥 Spitale"
+    },
+    {
+      "id": "pompieri",
+      "tag": "amenity",
+      "value": "fire_station",
+      "label": "🚒 Pompieri"
+    }
+  ],
+  "notice": "Urgență: sună la 112. Harta este incompletă și nu înlocuiește indicațiile autorităților (RO-Alert).",
+  "i18n": {
+    "en": {
+      "tagline": "where to go in an emergency",
+      "singular": "Emergency place",
+      "fields": {
+        "emergency": "Emergency",
+        "amenity": "Type",
+        "opening_hours": "Hours",
+        "phone": "Phone",
+        "operator": "Operator"
+      },
+      "values": {
+        "yes": "yes",
+        "assembly_point": "assembly point",
+        "hospital": "hospital",
+        "fire_station": "fire station"
+      },
+      "reports": {
+        "ok": "✅ It is there",
+        "blocked": "🚧 Not accessible",
+        "missing": "❌ Not there"
+      },
+      "filters": {
+        "adunare": "Assembly points",
+        "spital": "🏥 Hospitals",
+        "pompieri": "🚒 Fire stations"
+      },
+      "notice": "Emergency: call 112. The map is incomplete and does not replace official instructions (RO-Alert)."
+    },
+    "hu": {
+      "tagline": "hova menj vészhelyzetben",
+      "singular": "Vészhelyzeti hely",
+      "fields": {
+        "emergency": "Sürgősség",
+        "amenity": "Típus",
+        "opening_hours": "Nyitvatartás",
+        "phone": "Telefon",
+        "operator": "Üzemeltető"
+      },
+      "values": {
+        "yes": "igen",
+        "assembly_point": "gyülekezőpont",
+        "hospital": "kórház",
+        "fire_station": "tűzoltóság"
+      },
+      "reports": {
+        "ok": "✅ Ott van",
+        "blocked": "🚧 Nem hozzáférhető",
+        "missing": "❌ Nincs ott"
+      },
+      "filters": {
+        "adunare": "Gyülekezőpontok",
+        "spital": "🏥 Kórházak",
+        "pompieri": "🚒 Tűzoltók"
+      },
+      "notice": "Vészhelyzet: hívd a 112-t. A térkép hiányos, nem helyettesíti a hatóságok utasításait (RO-Alert)."
+    },
+    "de": {
+      "tagline": "wohin im Notfall",
+      "singular": "Notfallort",
+      "fields": {
+        "emergency": "Notfall",
+        "amenity": "Art",
+        "opening_hours": "Öffnungszeiten",
+        "phone": "Telefon",
+        "operator": "Betreiber"
+      },
+      "values": {
+        "yes": "ja",
+        "assembly_point": "Sammelplatz",
+        "hospital": "Krankenhaus",
+        "fire_station": "Feuerwache"
+      },
+      "reports": {
+        "ok": "✅ Ist vorhanden",
+        "blocked": "🚧 Nicht zugänglich",
+        "missing": "❌ Nicht vorhanden"
+      },
+      "filters": {
+        "adunare": "Sammelplätze",
+        "spital": "🏥 Krankenhäuser",
+        "pompieri": "🚒 Feuerwehr"
+      },
+      "notice": "Notfall: 112 anrufen. Die Karte ist unvollständig und ersetzt keine behördlichen Anweisungen (RO-Alert)."
+    },
+    "fr": {
+      "tagline": "où aller en cas d’urgence",
+      "singular": "Lieu d’urgence",
+      "fields": {
+        "emergency": "Urgence",
+        "amenity": "Type",
+        "opening_hours": "Horaires",
+        "phone": "Téléphone",
+        "operator": "Exploitant"
+      },
+      "values": {
+        "yes": "oui",
+        "assembly_point": "point de rassemblement",
+        "hospital": "hôpital",
+        "fire_station": "pompiers"
+      },
+      "reports": {
+        "ok": "✅ Il est là",
+        "blocked": "🚧 Inaccessible",
+        "missing": "❌ Introuvable"
+      },
+      "filters": {
+        "adunare": "Rassemblement",
+        "spital": "🏥 Hôpitaux",
+        "pompieri": "🚒 Pompiers"
+      },
+      "notice": "Urgence : appelez le 112. La carte est incomplète et ne remplace pas les consignes officielles (RO-Alert)."
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde mergi la nevoie?",
+      "lead": "Puncte de adunare, spitale și pompieri din România cunoscute de OpenStreetMap. Uită-te înainte să ai nevoie.",
+      "cards": [
+        [
+          "📍",
+          "Pregătește-te din timp",
+          "Alege acum un loc de întâlnire cu familia și deschide o dată zona ta, ca punctele să rămână în telefon."
+        ],
+        [
+          "🚒",
+          "Spitale și pompieri",
+          "Filtre separate, cu drumul într-o apăsare."
+        ]
+      ],
+      "faq": [
+        [
+          "Sunt aici adăposturile oficiale de protecție civilă?",
+          "Nu. Lista oficială nu e încă inclusă, iar OpenStreetMap are foarte puține. Întreabă la primărie sau la ISU județean."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where do you go when it matters?",
+      "lead": "Assembly points, hospitals and fire stations in Romania known to OpenStreetMap. Look before you need it.",
+      "cards": [
+        [
+          "📍",
+          "Prepare ahead",
+          "Pick a family meeting place now and open your area once so the points stay on the phone."
+        ],
+        [
+          "🚒",
+          "Hospitals and fire stations",
+          "Separate filters, directions in one tap."
+        ]
+      ],
+      "faq": [
+        [
+          "Are official civil-protection shelters included?",
+          "No. The official list is not included yet and OpenStreetMap has very few. Ask your town hall or county emergency inspectorate."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hova mész, ha baj van?",
+      "lead": "Gyülekezőpontok, kórházak és tűzoltóságok Romániában az OpenStreetMap szerint. Nézd meg, mielőtt kell.",
+      "cards": [
+        [
+          "📍",
+          "Készülj előre",
+          "Válassz most családi találkozóhelyet, és nyisd meg egyszer a környékedet, hogy a pontok a telefonon maradjanak."
+        ],
+        [
+          "🚒",
+          "Kórházak és tűzoltók",
+          "Külön szűrők, útvonal egy koppintással."
+        ]
+      ],
+      "faq": [
+        [
+          "Benne vannak a hivatalos óvóhelyek?",
+          "Nem. A hivatalos lista még nincs benne, az OpenStreetMapben nagyon kevés van. Kérdezd a polgármesteri hivatalt vagy a megyei katasztrófavédelmet."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wohin, wenn es ernst wird?",
+      "lead": "Sammelplätze, Krankenhäuser und Feuerwachen in Rumänien laut OpenStreetMap. Vorher nachsehen.",
+      "cards": [
+        [
+          "📍",
+          "Vorsorgen",
+          "Jetzt einen Familientreffpunkt wählen und die Gegend einmal öffnen, damit die Punkte gespeichert bleiben."
+        ],
+        [
+          "🚒",
+          "Kliniken und Feuerwehr",
+          "Eigene Filter, Route mit einem Tipp."
+        ]
+      ],
+      "faq": [
+        [
+          "Sind offizielle Schutzräume enthalten?",
+          "Nein. Die amtliche Liste fehlt noch, OpenStreetMap kennt sehr wenige. Frag das Rathaus oder die Kreis-Katastrophenschutzstelle."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où aller quand ça compte ?",
+      "lead": "Points de rassemblement, hôpitaux et pompiers de Roumanie connus d’OpenStreetMap. Regardez avant d’en avoir besoin.",
+      "cards": [
+        [
+          "📍",
+          "Préparez-vous",
+          "Choisissez un lieu de rendez-vous et ouvrez une fois votre zone pour garder les points sur le téléphone."
+        ],
+        [
+          "🚒",
+          "Hôpitaux et pompiers",
+          "Filtres dédiés, itinéraire en un geste."
+        ]
+      ],
+      "faq": [
+        [
+          "Les abris officiels sont-ils inclus ?",
+          "Non. La liste officielle n’est pas encore intégrée et OpenStreetMap en compte très peu. Demandez à la mairie ou à l’inspection départementale."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+name: Publicare
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  pages:
+    runs-on: ubuntu-26.04
+    permissions: { contents: read, pages: write, id-token: write }
+    environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: chiuta/vatra-core, ref: 4dac0fd1eb0f090ec8f760f7c5a968799bcded2e, path: core }  # vatra-core 0.4.0
+      - uses: actions/setup-node@v4
+        with: { node-version: latest }
+      - run: node core/build.mjs . _pages/app
+      - run: node core/landing.mjs . _pages
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _pages }
+      - id: deploy
+        uses: actions/deploy-pages@v4
