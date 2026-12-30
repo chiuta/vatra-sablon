@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/checkout@v7
-        with: { repository: chiuta/vatra-core, ref: 4f94d86d49c63ec08761d193633ba384cd35add8, path: core }  # vatra-core 0.12.0
+        with: { repository: chiuta/vatra-core, ref: 87aff68628ae0a02f693207ae5341627d5b5747d, path: core }  # vatra-core 0.13.0
       - uses: actions/setup-node@v7
         with: { node-version: latest }
       - run: node core/build.mjs . _pages/app
